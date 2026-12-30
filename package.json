@@ -1,0 +1,21 @@
+{
+  "name": "bians-travel-map",
+  "version": "1.0.3",
+  "description": "Bian's Travel Map（边的旅行地图）",
+  "private": true,
+  "main": "public/home.html",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "travel",
+    "map",
+    "homepage"
+  ],
+  "author": "mitr-yuzr",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
